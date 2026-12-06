@@ -2,13 +2,13 @@
   <img src="https://raw.githubusercontent.com/morphaion/spec/main/brand/morphaion-logo-512.png" alt="Morphaion logo" width="140">
 </p>
 
-<h3 align="center">Form, change, relation, evolution, time.</h3>
+<h3 align="center">One formal model for systems that keep changing.</h3>
 
-Morphaion is a model for systems that keep changing: software, business processes and the organizations that run them. People and AI agents define, change and manage them in one shared model.
+<p align="center">A governance and context layer for people and AI agents.</p>
+
+Software, business processes and organizations never stop changing, yet they are described in fragments: code, process diagrams, ERP settings, documents, task trackers. Morphaion brings them into one formal model of what exists, why it exists and how it changes over time. People and AI agents work in the same model: agents get the full context they need, every change is governed by explicit rules and approvals, and the effect of a change can be checked before it is made.
 
 > Everything is a typed entity, connected to others, changing over time through events produced by actors.
-
-Issue trackers were built to hand tasks from one person to another. Morphaion is built around the system itself: its components, the knowledge behind them and how they change, so agents work with full context and people can see why things are the way they are.
 
 | Repository | What it holds |
 |---|---|
@@ -17,4 +17,4 @@ Issue trackers were built to hand tasks from one person to another. Morphaion is
 
 The model is at version 0.1, a proposal. The most useful feedback is a counter-example: a process that does not fit, or a question the model cannot answer. Open an issue or a discussion in [spec](https://github.com/morphaion/spec).
 
-<sub>*Morphaion*: from the Greek *morphē* (form) and *aiōn* (age). Form through time.</sub>
+<sub>*Morphaion*: from the Greek *morphē* (form) and *aiōn* (age). Form through time: *form, change, relation, evolution, time.*</sub>
