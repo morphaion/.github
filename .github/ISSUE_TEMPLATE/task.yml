@@ -1,0 +1,32 @@
+name: Task
+description: A piece of work to do in this repository
+labels: ["enhancement"]
+projects: ["morphaion/1"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be true when this is done, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: Checkable criteria, one per line.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: input
+    id: plan
+    attributes:
+      label: Plan
+      description: Path of the plan in agent-workbench/plans/, for non-trivial work.
+      placeholder: agent-workbench/plans/YYYY-MM-DD-topic.md
+  - type: textarea
+    id: related
+    attributes:
+      label: Related
+      description: Issues in other repositories that belong to the same change (the spec issue comes first).

@@ -1,0 +1,27 @@
+name: Decision
+description: A choice that needs a decision before work can go on
+labels: ["decision"]
+projects: ["morphaion/1"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: The decision to make, in one sentence, and what waits on it.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options
+      description: Each option with what it costs, what it gains and the way out.
+    validations:
+      required: true
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Recommendation
+      description: The recommended option and why.
+  - type: markdown
+    attributes:
+      value: Once decided, the decision is recorded in morphaion/spec docs/roadmap.md with its date and reason.

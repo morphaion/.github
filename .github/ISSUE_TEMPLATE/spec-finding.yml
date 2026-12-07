@@ -1,0 +1,39 @@
+name: Spec finding
+description: Two places that disagree, or something the spec or grammar does not cover
+labels: ["spec-finding"]
+projects: ["morphaion/1"]
+body:
+  - type: markdown
+    attributes:
+      value: Spec findings belong in morphaion/spec, wherever they were found.
+  - type: input
+    id: found-in
+    attributes:
+      label: Found in
+      description: Where the finding came up (repository, file, issue or pull request).
+      placeholder: morphaion/core#12, morph/parser
+  - type: textarea
+    id: locations
+    attributes:
+      label: What disagrees
+      description: Each location as file:line, and what it says.
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Source of truth
+      description: Which side is right, if known. docs/model.md wins for the model, docs/grammar.ebnf for syntax.
+      options:
+        - Not known yet
+        - docs/model.md
+        - docs/grammar.ebnf
+        - docs/language.md
+        - docs/whitepaper.md
+        - Neither, the spec has a gap
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed fix
