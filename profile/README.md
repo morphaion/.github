@@ -15,6 +15,8 @@ Software, business processes and organizations never stop changing, yet they are
 | [**spec**](https://github.com/morphaion/spec) | The white paper and the model specification. Start here. |
 | [**core**](https://github.com/morphaion/core) | The reference implementation in Go |
 
+How we work is written down in the [Morphaion manifesto](https://github.com/morphaion/spec/blob/main/docs/manifesto.md): seven principles for turning ideas into change, for people and AI agents together.
+
 The model is at version 0.1, a proposal. The most useful feedback is a counter-example: a process that does not fit, or a question the model cannot answer. Open an issue or a discussion in [spec](https://github.com/morphaion/spec).
 
 <sub>*Morphaion*: from the Greek *morphē* (form) and *aiōn* (age). Form through time: *form, change, relation, evolution, time.*</sub>
